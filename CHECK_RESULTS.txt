@@ -1,0 +1,5 @@
+PASS: 15 standalone Kotlin assertions (actual Models.kt and Presentation.kt; stub annotations only).
+PASS: six endpoints/methods, key queries, documented fields, upload and WorkManager structure match API contract by static inspection.
+PASS: 8 Android XML files parse as XML (not an Android resource compile).
+PASS: four bottom navigation items.
+NOT RUN: Android Gradle build, JUnit via Gradle, APK/device/emulator tests, live API calls; SDK/dependencies/network and personal key unavailable.

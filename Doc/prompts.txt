@@ -1,0 +1,72 @@
+============================================================
+              SMARTLANDMARKS - AI PROMPT LOG
+============================================================
+Course: CSE489 - Mobile Application Development
+Project: SmartLandmarks - Lab Exam v5
+AI tool: ChatGPT
+Coverage: Lab exam planning, implementation, troubleshooting, manual
+feature testing and submission preparation in this conversation.
+This is a selected log, not an exhaustive transcript. Quoted entries are
+verbatim or minimally formatted; screenshot-only exchanges are described.
+No API keys, personal GPS coordinates or screenshot contents are reproduced.
+
+A. PLANNING AND INITIAL IMPLEMENTATION
+
+01. "Guide me, what is the plan?" [Attached exam PDF and API reference.]
+
+
+
+B. BUILD AND MAP TROUBLESHOOTING
+
+05. [Shared Android Studio screenshot showing Gradle/JVM incompatibility.]
+06. [Shared emulator screenshot showing OpenStreetMap blocked tiles.]
+
+
+
+C. DEVICE TESTING
+
+09. "I have installed it on my phone. Now how do I check it, guide me step by step, so that I can submit it"
+10. [Shared screenshots of successful API sync, map details and landmark list.]
+11. "there are some negative scores"
+12. "there are no scores higher than 0"
+13. [Confirmed sorting, filtering and GPS tests; shared completed visits.]
+14. [Shared screenshots of HTTP 403 and network errors during creation.]
+15. "okay lets test this later"
+16. [Confirmed offline caching, offline visit queue and reconnection sync.]
+17. [Shared screenshot of network error on app restart.]
+18. "by this does it mean today Strict deadline by 4th December 2026 midnight."
+19. "so i got time left"
+20. "how many tests we got left?"
+
+D. FINAL API FIXES AND VERIFICATION
+
+21. [Shared screenshot of Kotlin null-title conversion error.]
+22. "now it's running, ig now I should move towards submission now"
+23. [Shared screenshot of recurring 403 during landmark creation.]
+24. "how do I use postman"
+25. [Shared successful Postman creation without image: HTTP 200.]
+26. [Shared successful Postman creation with image: HTTP 200.]
+27. "now it's working I can create landmarks with images"
+28. "soft deleted"
+29. [Confirmed successful restoration and final validation tests.]
+
+
+
+============================================================
+             FILES / AREAS WITH SUBSTANTIAL AI ASSISTANCE
+============================================================
+Under app/src/main/java/com/example/smartlandmarks/:
+- LandmarkApp.kt
+- ui/MainActivity.kt
+- ui/Presentation.kt
+- data/LandmarkApi.kt
+- data/LandmarkRepository.kt
+- data/Models.kt
+- data/LocalDatabase.kt
+- worker/VisitWorker.kt
+
+Other AI-assisted areas:
+- app/src/main/res/ layouts, menus, themes and drawable resources.
+- AndroidManifest.xml, Gradle configuration, setup scripts and tests.
+- README.txt, Ai_usage.txt and supporting explanation/testing documents.
+============================================================

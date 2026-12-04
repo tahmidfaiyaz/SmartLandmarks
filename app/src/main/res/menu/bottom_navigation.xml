@@ -1,0 +1,6 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_map" android:icon="@drawable/ic_pin" android:title="Map"/>
+    <item android:id="@+id/nav_landmarks" android:icon="@drawable/ic_list" android:title="Landmarks"/>
+    <item android:id="@+id/nav_activity" android:icon="@drawable/ic_activity" android:title="Activity"/>
+    <item android:id="@+id/nav_add" android:icon="@drawable/ic_add" android:title="Add/View"/>
+</menu>

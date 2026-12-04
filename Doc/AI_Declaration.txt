@@ -1,0 +1,77 @@
+============================================================
+             CSE489 - AI USE DECLARATION AND PROMPT LOG
+                  SMART GEO-TAGGED LANDMARKS V5
+============================================================
+Student name: Tahmid Faiyaz
+Student ID:   23201212
+Course:       CSE489 - Mobile Application Development
+Project:      SmartLandmarks - Lab Exam v5
+Date:         4 December 2026
+
+1. AI TOOL(S) USED
+[X] ChatGPT
+
+2. PURPOSE AND EXTENT OF AI ASSISTANCE
+[X] Analysis of the lab exam PDF and supplied API documentation
+[X] Architecture, technology selection and implementation planning
+[X] REST API integration, Room database and WorkManager implementation
+[X] GPS, map, image upload and offline functionality
+[X] Debugging
+[X] Manual testing guidance
+
+3. WHAT AI HELPED CREATE
+
+
+- Four-tab navigation, landmark map, score markers, details and list filters.
+- Retrofit/OkHttp API integration and Kotlin data models for all six actions.
+- Room entities, DAO interfaces, repository and persistent visit queue.
+- WorkManager worker for asynchronous polling and offline synchronization.
+- Location retrieval, image picker, multipart uploads and soft deletion/
+  restoration.
+- Presentation logic, input validation and error-handling mechanisms.
+- Test guidance, code walkthrough and documentation drafts.
+
+
+4. WORK PERFORMED / VERIFIED BY THE STUDENT
+
+- Configured Android Studio and a compatible Gradle JVM.
+- Built and ran the project on an emulator and installed it on a phone.
+- Entered the assigned API key and tested location permissions.
+- Applied AI-suggested code replacements and reran the application.
+- Tested landmark lists, sorting, filtering, map interaction, GPS,
+  online visits and activity history on the device.
+- Tested offline caching, queued visits and reconnection synchronization.
+- Used Postman to test the create_landmark endpoint with and without images.
+- Retested creation with an image after the multipart request revision.
+- Tested soft deletion, restoration, restart persistence and validation.
+- Provided screenshots and feedback during troubleshooting.
+
+5. AI-ASSISTED BUG FIXES
+
+- JVM compatibility: changed Gradle JVM from 25 to 21.
+- Map tiles: revised LandmarkApp.kt and MainActivity.kt to configure a
+  meaningful User-Agent and the OpenStreetMap tile source.
+- Null API values: revised Models.kt to safely map nullable titles and
+  other nullable DTO fields into non-null database entities.
+- Creation errors: revised LandmarkApi.kt and LandmarkRepository.kt to
+  construct form-data with MultipartBody.Builder and report HTTP 403
+  errors more accurately. Postman helped isolate the request issue.
+
+6. LIMITATIONS AND VERIFICATION
+
+Testing was primarily manual. The initial generated project was not
+compiled or tested on Android by ChatGPT itself; the student subsequently
+built and tested it on their own devices. A complete automated Android test
+suite has not been verified. Live operations depend on the faculty server.
+No separate backend was created. The app uses the supplied faculty API.
+
+7. DECLARATION
+
+I have disclosed the extent of AI assistance used in planning, generating,
+debugging, testing guidance and documenting this project. I understand that
+I am responsible for reviewing the final source code and documentation,
+demonstrating the implemented features and explaining the implementation.
+
+Student signature/name: Tahmid Faiyaz
+Date: 4 December 2026
+
